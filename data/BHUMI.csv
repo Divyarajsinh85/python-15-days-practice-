@@ -1,11 +1,11 @@
-driver_id,name,email,driver_type,route_code,fuel_efficiency_score,on_time_score,safety_score,attendance_pct
-DRV-1001,Ramesh Parmar,ramesh.parmar@fleetmail.in,long_haul,RT-BHV-MUM,88.5,92.0,90.0,96.0
-DRV-1002,Suresh Solanki,suresh.solanki@fleetmail.in,local,RT-BHV-CITY,81.0,85.5,84.0,91.5
-DRV-1003,Vikram Jadeja,vikram.jadeja@fleetmail.in,long_haul,RT-AMD-DEL,94.0,95.5,96.0,98.0
-DRV-1004,Mahesh Rathod,mahesh.rathod@fleetmail.in,local,RT-SUR-VAPI,68.0,72.0,70.5,82.0
-DRV-1005,Harish Makwana,harish.makwana@fleetmail.in,long_haul,RT-RJK-PUNE,86.0,89.0,87.5,94.0
-DRV-1006,Karan Gohil,karan.gohil@fleetmail.in,local,RT-BHV-SIHOR,77.5,80.0,79.0,88.0
-DRV-1007,Pravin Zala,pravin.zala@fleetmail.in,long_haul,RT-AMD-JAI,91.0,88.5,92.5,95.0
-DRV-1008,Nitin Chavda,nitin.chavda@fleetmail.in,local,RT-BVR-GAND,64.5,70.0,66.0,79.0
-DRV-1009,Deepak Baraiya,deepak.baraiya@fleetmail.in,long_haul,RT-MUM-BLR,89.5,91.0,88.0,93.5
-DRV-1010,Ashok Vaghela,ashok.vaghela@fleetmail.in,local,RT-SUR-BRC,83.0,84.5,85.0,90.0
+driver_id,name,email,driver_type,route_code,attendance_pct,fuel_efficiency_score,on_time_score,safety_score,weekly_work_hours,trips_per_week,rto_challan_rupees,loading_weight_kg,unloading_weight_kg,driver_expenses,weight_loss_kg,weight_loss_rupees,total_loss_rupees,behaviour_score,behaviour_rating,needs_action
+DRV-1001,Ramesh Parmar,ramesh.parmar@fleetmail.in,long_haul,RT-BHV-MUM,96.0,88.5,92.0,90.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,96.2,Excellent,False
+DRV-1002,Suresh Solanki,suresh.solanki@fleetmail.in,local,RT-BHV-CITY,91.5,81.0,85.5,84.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,93.5,Excellent,False
+DRV-1003,Vikram Jadeja,vikram.jadeja@fleetmail.in,long_haul,RT-AMD-DEL,98.0,94.0,95.5,96.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,98.4,Excellent,False
+DRV-1004,Mahesh Rathod,mahesh.rathod@fleetmail.in,local,RT-SUR-VAPI,82.0,68.0,72.0,70.5,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,87.55,Excellent,False
+DRV-1005,Harish Makwana,harish.makwana@fleetmail.in,long_haul,RT-RJK-PUNE,94.0,86.0,89.0,87.5,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,95.05,Excellent,False
+DRV-1006,Karan Gohil,karan.gohil@fleetmail.in,local,RT-BHV-SIHOR,88.0,77.5,80.0,79.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,91.3,Excellent,False
+DRV-1007,Pravin Zala,pravin.zala@fleetmail.in,long_haul,RT-AMD-JAI,95.0,91.0,88.5,92.5,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,96.75,Excellent,False
+DRV-1008,Nitin Chavda,nitin.chavda@fleetmail.in,local,RT-BVR-GAND,79.0,64.5,70.0,66.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,85.6,Excellent,False
+DRV-1009,Deepak Baraiya,deepak.baraiya@fleetmail.in,long_haul,RT-MUM-BLR,93.5,89.5,91.0,88.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,95.1,Excellent,False
+DRV-1010,Ashok Vaghela,ashok.vaghela@fleetmail.in,local,RT-SUR-BRC,90.0,83.0,84.5,85.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,93.5,Excellent,False
