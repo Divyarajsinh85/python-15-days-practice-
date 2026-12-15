@@ -4,7 +4,6 @@
 import csv                  # to write cell
 import json                 # to formet the data
 from pathlib import Path    # to add folder and file in a path.
-
 from models import Driver
 from seed_driver_data import driver_sample_data
 
