@@ -1,11 +1,21 @@
-driver_id,name,email,driver_type,route_code,attendance_pct,fuel_efficiency_score,on_time_score,safety_score,weekly_work_hours,trips_per_week,rto_challan_rupees,loading_weight_kg,unloading_weight_kg,driver_expenses,weight_loss_kg,weight_loss_rupees,total_loss_rupees,behaviour_score,behaviour_rating,needs_action
-DRV-1001,Ramesh Parmar,ramesh.parmar@fleetmail.in,long_haul,RT-BHV-MUM,96.0,88.5,92.0,90.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,96.2,Excellent,False
-DRV-1002,Suresh Solanki,suresh.solanki@fleetmail.in,local,RT-BHV-CITY,91.5,81.0,85.5,84.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,93.5,Excellent,False
-DRV-1003,Vikram Jadeja,vikram.jadeja@fleetmail.in,long_haul,RT-AMD-DEL,98.0,94.0,95.5,96.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,98.4,Excellent,False
-DRV-1004,Mahesh Rathod,mahesh.rathod@fleetmail.in,local,RT-SUR-VAPI,82.0,68.0,72.0,70.5,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,87.55,Excellent,False
-DRV-1005,Harish Makwana,harish.makwana@fleetmail.in,long_haul,RT-RJK-PUNE,94.0,86.0,89.0,87.5,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,95.05,Excellent,False
-DRV-1006,Karan Gohil,karan.gohil@fleetmail.in,local,RT-BHV-SIHOR,88.0,77.5,80.0,79.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,91.3,Excellent,False
-DRV-1007,Pravin Zala,pravin.zala@fleetmail.in,long_haul,RT-AMD-JAI,95.0,91.0,88.5,92.5,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,96.75,Excellent,False
-DRV-1008,Nitin Chavda,nitin.chavda@fleetmail.in,local,RT-BVR-GAND,79.0,64.5,70.0,66.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,85.6,Excellent,False
-DRV-1009,Deepak Baraiya,deepak.baraiya@fleetmail.in,long_haul,RT-MUM-BLR,93.5,89.5,91.0,88.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,95.1,Excellent,False
-DRV-1010,Ashok Vaghela,ashok.vaghela@fleetmail.in,local,RT-SUR-BRC,90.0,83.0,84.5,85.0,48.0,4,0.0,10000.0,10000.0,10000.0,0.0,0.0,0.0,93.5,Excellent,False
+driver_id,name,truck_number,phone,driver_type,route_code,attendance_pct,fuel_efficiency_score,on_time_score,safety_score,weekly_work_hours,trips_per_week,rto_challan_rupees,loading_weight_kg,unloading_weight_kg,driver_expenses,weight_loss_kg,weight_loss_rupees,total_loss_rupees,behaviour_score,behaviour_rating,needs_action
+DRV-1001,Ramesh Parmar,GJ-04-AV-4821,9825041827,long_haul,RT-BHV-MUM,96.0,88.5,92.0,90.0,58.0,3,0.0,18500.0,18500.0,11500.0,0.0,0.0,0.0,91.83,Excellent,False
+DRV-1002,Suresh Solanki,GJ-04-AU-7312,9909236451,local,RT-BHV-CITY,91.5,81.0,85.5,84.0,46.0,8,500.0,9800.0,9800.0,8200.0,0.0,0.0,500.0,91.58,Excellent,True
+DRV-1003,Vikram Jadeja,GJ-03-BV-2209,9426178530,long_haul,RT-AMD-DEL,98.0,94.0,95.5,96.0,62.0,2,0.0,24000.0,24000.0,7000.0,0.0,0.0,0.0,92.28,Excellent,False
+DRV-1004,Mahesh Rathod,GJ-05-BX-5538,7016239845,local,RT-SUR-VAPI,82.0,68.0,72.0,70.5,54.0,6,2500.0,12000.0,11960.0,14000.0,40.0,400.0,2900.0,64.9,Average,True
+DRV-1005,Harish Makwana,GJ-03-AW-9076,8866413092,long_haul,RT-RJK-PUNE,94.0,86.0,89.0,87.5,60.0,3,0.0,20000.0,19990.0,11000.0,10.0,100.0,100.0,88.8,Excellent,True
+DRV-1006,Karan Gohil,GJ-04-AV-1164,9714582306,local,RT-BHV-CITY,88.0,77.5,80.0,79.0,48.0,7,500.0,8500.0,8490.0,9000.0,10.0,100.0,600.0,90.1,Excellent,True
+DRV-1007,Pravin Zala,GJ-01-BT-6643,9979034718,long_haul,RT-AMD-DEL,95.0,91.0,88.5,92.5,64.0,3,0.0,22000.0,22000.0,10500.0,0.0,0.0,0.0,93.12,Excellent,False
+DRV-1008,Nitin Chavda,GJ-06-AX-3380,9328167450,local,RT-VAD-SUR,79.0,64.5,70.0,66.0,56.0,5,4000.0,14000.0,13890.0,17500.0,110.0,1100.0,5100.0,52.67,Average,True
+DRV-1009,Deepak Baraiya,GJ-04-AU-8825,9638275104,long_haul,RT-BHV-MUM,93.5,89.5,91.0,88.0,66.0,2,0.0,25000.0,24995.0,7500.0,5.0,50.0,50.0,89.01,Excellent,True
+DRV-1010,Ashok Vaghela,GJ-05-BY-2951,9099317562,local,RT-SUR-BRC,90.0,83.0,84.5,85.0,44.0,8,1000.0,10500.0,10500.0,9500.0,0.0,0.0,1000.0,89.67,Excellent,True
+DRV-1011,Bharat Dabhi,GJ-04-AW-5107,9824659013,local,RT-BHV-ALANG,84.0,72.0,75.0,68.0,52.0,9,1500.0,13000.0,12960.0,12500.0,40.0,400.0,1900.0,68.3,Average,True
+DRV-1012,Jayesh Chauhan,GJ-04-AV-3396,7436091827,regional,RT-BHV-AMD,92.0,85.0,82.0,86.0,54.0,5,0.0,19000.0,19000.0,9800.0,0.0,0.0,0.0,94.2,Excellent,False
+DRV-1013,Kishor Rabari,GJ-12-BV-7740,8140275936,long_haul,RT-BHUJ-AMD,85.0,79.0,74.0,77.0,60.0,3,3000.0,23000.0,22940.0,13500.0,60.0,600.0,3600.0,52.12,Average,True
+DRV-1014,Manoj Bharwad,GJ-14-AU-2284,9638440271,regional,RT-AML-BHV,94.0,90.0,87.0,91.0,52.0,5,0.0,16000.0,16000.0,9800.0,0.0,0.0,0.0,96.1,Excellent,False
+DRV-1015,Dilip Sarvaiya,GJ-11-AX-6019,9033812645,regional,RT-JND-RJK,89.0,84.0,86.0,83.0,50.0,6,500.0,15000.0,14990.0,10800.0,10.0,100.0,600.0,90.3,Excellent,True
+DRV-1016,Rajesh Ahir,GJ-10-BV-4472,8849216037,long_haul,RT-JAM-MUM,83.0,74.0,71.0,73.0,63.0,3,2000.0,21000.0,20930.0,14500.0,70.0,700.0,2700.0,53.98,Average,True
+DRV-1017,Mukesh Dodiya,GJ-04-AV-9902,7567120348,local,RT-BHV-ALANG,78.0,70.0,68.0,65.0,55.0,7,3500.0,9000.0,8940.0,13000.0,60.0,600.0,4100.0,55.1,Average,True
+DRV-1018,Naresh Vala,GJ-04-AW-1853,9265038471,regional,RT-BHV-AMD,95.0,88.0,90.0,89.0,51.0,5,0.0,17500.0,17495.0,9200.0,5.0,50.0,50.0,96.0,Excellent,True
+DRV-1019,Bhupat Mer,GJ-18-AU-3067,9714920683,long_haul,RT-AMD-DEL,74.0,62.0,66.0,58.0,68.0,2,4500.0,24000.0,23880.0,16000.0,120.0,1200.0,5700.0,35.05,Needs Attention,True
+DRV-1020,Sanjay Gadhvi,GJ-06-BW-8514,9898246713,regional,RT-VAD-SUR,90.0,80.0,83.0,81.0,53.0,5,1000.0,18000.0,17985.0,10500.0,15.0,150.0,1150.0,86.0,Excellent,True

@@ -3,6 +3,7 @@ from __future__ import annotations
 from collections import Counter, defaultdict
 
 from models import Driver, load_seed_drivers
+from seed_driver_data import COMPANY_NAME
 
 
 def fleet_summary(drivers: list[Driver]) -> dict[str, object]:
@@ -91,6 +92,7 @@ def print_analytics_report(drivers: list[Driver]) -> None:
     ratings = rating_breakdown(drivers)
     routes = group_by_route(drivers)
 
+    print(f"##### {COMPANY_NAME} - WEEKLY DRIVER REPORT #####\n")
     print("=== FLEET SUMMARY ===")
     for key, value in summary.items():
         print(f"  {key}: {value}")

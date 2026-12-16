@@ -1,4 +1,5 @@
 from __future__ import annotations
+import re
 from dataclasses import dataclass
 
 from seed_driver_data import driver_sample_data
@@ -7,7 +8,8 @@ from seed_driver_data import driver_sample_data
 class Driver:
     driver_id: str
     name: str
-    email: str
+    truck_number: str
+    phone: str
     driver_type: str
     route_code: str
     attendance_pct: float
@@ -25,7 +27,8 @@ class Driver:
     def __post_init__(self) -> None:
         self.driver_id = str(self.driver_id).strip().upper().replace(" ", "-")
         self.name = " ".join(str(self.name).strip().split()).title()
-        self.email = str(self.email).strip().lower()
+        self.truck_number = str(self.truck_number).strip().upper().replace(" ", "-")
+        self.phone = "".join(ch for ch in str(self.phone) if ch.isdigit())[-10:]
         self.driver_type = str(self.driver_type).strip().lower().replace(" ", "_")
         self.route_code = str(self.route_code).strip().upper()
 
@@ -45,8 +48,10 @@ class Driver:
             raise ValueError(f"Invalid driver_id '{self.driver_id}': must start with 'DRV-'.")
         if len(self.name) < 2:
             raise ValueError("Driver name must be at least 2 characters.")
-        if "@" not in self.email:
-            raise ValueError(f"Invalid email '{self.email}'.")
+        if not re.fullmatch(r"[A-Z]{2}-\d{2}-[A-Z]{1,3}-\d{4}", self.truck_number):
+            raise ValueError(f"Invalid truck_number '{self.truck_number}': use format GJ-04-AV-1234.")
+        if not re.fullmatch(r"[6-9]\d{9}", self.phone):
+            raise ValueError(f"Invalid phone '{self.phone}': must be a 10-digit Indian mobile number.")
         if not (0.0 <= self.attendance_pct <= 100.0):
             raise ValueError("attendance_pct must be between 0 and 100.")
         if self.trips_per_week < 0 or self.rto_challan_rupees < 0:
@@ -127,7 +132,7 @@ class Driver:
 
     def format_cli_row(self) -> str:
         return (
-            f"{self.cli_status_badge():<11} | {self.driver_id} | {self.name:<16} | "
+            f"{self.cli_status_badge():<11} | {self.driver_id} | {self.name:<16} | {self.truck_number:<13} | "
             f"Score: {self.behaviour_score():>5.2f} | {self.behaviour_rating():<15} | "
             f"Loss: Rs.{self.total_loss_rupees():>7.2f}"
         )
@@ -136,7 +141,8 @@ class Driver:
         return {
             "driver_id": self.driver_id,
             "name": self.name,
-            "email": self.email,
+            "truck_number": self.truck_number,
+            "phone": self.phone,
             "driver_type": self.driver_type,
             "route_code": self.route_code,
             "attendance_pct": self.attendance_pct,
@@ -162,7 +168,8 @@ class Driver:
         return cls(
             driver_id=data.get("driver_id", ""),
             name=data.get("name", ""),
-            email=data.get("email", ""),
+            truck_number=data.get("truck_number", ""),
+            phone=data.get("phone", ""),
             driver_type=data.get("driver_type", "long_haul"),
             route_code=data.get("route_code", ""),
             attendance_pct=data.get("attendance_pct", 0.0),
