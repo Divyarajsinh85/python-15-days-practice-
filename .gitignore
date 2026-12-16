@@ -1,0 +1,7 @@
+@"
+__pycache__/
+*.pyc
+tempCodeRunnerFile.py
+.env
+venv/
+"@ | Out-File -Encoding utf8 .gitignore
